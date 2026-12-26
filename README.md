@@ -1,8 +1,7 @@
 # Yanwen Xu
 
-GPU systems engineer with a Ph.D. in heterogeneous computing (UC Santa Cruz).
+GPU driver engineer at Samsung, with a Ph.D. in heterogeneous computing from UC Santa Cruz.
 I measure, model, and speed up GPU workloads on mobile and edge SoCs.
-Currently a GPU engineer at Samsung.
 
 ### Selected work
 
