@@ -7,7 +7,7 @@ I measure, model, and speed up GPU workloads on mobile and edge SoCs.
 
 - **ExecuTorch Vulkan backend**: cooperative-matrix kernels for linear and matmul operators, merged into PyTorch's on-device runtime.
   The 4-bit kernels give 2.0x to 4.3x faster Llama 3.2 1B prefill on Intel Arc B580 and NVIDIA RTX 4070 Ti SUPER.
-  [#24000](https://github.com/pytorch/executorch/pull/24000) · [#19009](https://github.com/pytorch/executorch/pull/19009) · poster presenter, PyTorch Conference North America 2026
+  [#24000](https://github.com/pytorch/executorch/pull/24000) · [#19009](https://github.com/pytorch/executorch/pull/19009) · [poster](https://events.linuxfoundation.org/pytorch-conference-north-america/program/schedule-posters/?id=1294854) at PyTorch Conference North America 2026
 - **[igpu-roofline](https://github.com/xuyanwen2012/igpu-roofline)** measures achievable compute, bandwidth, and latency limits of mobile and integrated GPUs with Vulkan.
 - **[BetterTogether](https://github.com/ucsc-redwood/better-together)** pipelines an application across the CPU cores and integrated GPU of one SoC.
   2.14x geomean speedup over homogeneous GPU baselines on NVIDIA, Arm, and Qualcomm GPUs.
