@@ -19,4 +19,4 @@ C++ · Vulkan · CUDA · SYCL · Python · Rust
 
 ### More
 
-[Website](https://xuyanwen2012.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dz62UqAAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yanwenxu/)
+[Website](https://xuyanwen2012.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dz62UqAAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yanwenxu/) · [Email](mailto:xuyanwen2012@gmail.com)
