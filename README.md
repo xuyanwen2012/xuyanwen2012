@@ -1,41 +1,23 @@
-<div align="center">
+# Yanwen Xu
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=GPU+Engineer+%40+Samsung;Former+Indie+Game+Dev;Compilers+%26+Heterogeneous+Computing;Currently+learning+Rust+%F0%9F%A6%80)](https://github.com/xuyanwen2012)
+GPU systems engineer with a Ph.D. in heterogeneous computing (UC Santa Cruz).
+I measure, model, and speed up GPU workloads on mobile and edge SoCs.
+Currently a GPU engineer at Samsung.
 
-</div>
+### Selected work
 
----
+- **[BetterTogether](https://github.com/ucsc-redwood/better-together)** pipelines an application across the CPU cores and integrated GPU of one SoC.
+  2.14x geomean speedup over homogeneous GPU baselines on NVIDIA, Arm, and Qualcomm GPUs.
+  **Best Paper Award, IISWC 2025** · [paper](https://xuyanwen2012.github.io/publications/pdf-iiswc.pdf) · [slides](https://xuyanwen2012.github.io/publications/pdf-iiswc-slides.pdf)
+- **[Redwood](https://github.com/ucsc-redwood/redwood-aio)** splits tree-traversal workloads between CPUs and accelerators, with CUDA, SYCL, and HLS backends.
+  ISPASS 2023 · [paper](https://xuyanwen2012.github.io/publications/pdf-ispass.pdf) · [slides](https://xuyanwen2012.github.io/publications/pdf-ispass-slides.pdf)
+- **GPU Goldmines** specifies, runs, and tunes WebGPU kernels for LLM inference on edge devices.
+  arXiv 2026 · [paper](https://arxiv.org/pdf/2610.17321)
 
-```c
-struct developer {
-    const char *name;       // "Yanwen (Ivan) Xu"
-    const char *role;       // "GPU Engineer @ Samsung"
-    const char *languages;  // "C++, CUDA, Vulkan, Rust, Python"
-    const char *interests;  // "GPU kernels, compilers, game engines"
-};
-```
+### Tools
 
-<div align="center">
+C++ · Vulkan · CUDA · SYCL · Python · Rust
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Unreal](https://img.shields.io/badge/Unreal-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Linux](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+### More
 
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=xuyanwen2012&theme=tokyonight&hide_border=true)](https://github.com/xuyanwen2012)
-
-</div>
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/xuyanwen2012.github.io-222?style=flat&logo=github-pages&logoColor=white)](https://xuyanwen2012.github.io/)
-
-</div>
+[Website](https://xuyanwen2012.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dz62UqAAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yanwenxu/)
