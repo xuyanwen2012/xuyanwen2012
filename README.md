@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Yanwen Xu. Developer working on GPU compute. Former indie game designer.">
+  <img src="assets/header.svg" width="100%" alt="Ivan Xu. Developer working on GPU compute. Former indie game designer.">
 </p>
 
 ```c
-struct developer yanwen = {
-  .name = "Yanwen (Ivan) Xu",
+struct developer ivan = {
+  .name = "Ivan Xu",
   .does = "GPU compute",
   .past = "indie game designer",
 };
