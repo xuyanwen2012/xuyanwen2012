@@ -1,26 +1,35 @@
 # Yanwen Xu
 
-GPU driver engineer at Samsung, with a Ph.D. in heterogeneous computing from UC Santa Cruz.
-I measure, model, and speed up GPU workloads on mobile and edge SoCs.
+I build games, the engines that run them, and tools for understanding GPUs.
 
-### Selected work
+In 2015 I made an army-battle game in RPG Maker XP. In 2026 I built a new engine that runs it on Linux, macOS, and Android.
 
-- **ExecuTorch Vulkan backend**: cooperative-matrix kernels for linear and matmul operators, merged into PyTorch's on-device runtime.
-  The 4-bit kernels give 2.0x to 4.3x faster Llama 3.2 1B prefill on Intel Arc B580 and NVIDIA RTX 4070 Ti SUPER.
-  [#24000](https://github.com/pytorch/executorch/pull/24000) · [#19009](https://github.com/pytorch/executorch/pull/19009) · [poster](https://events.linuxfoundation.org/pytorch-conference-north-america/program/schedule-posters/?id=1294854) at PyTorch Conference North America 2026
-- **[igpu-roofline](https://github.com/xuyanwen2012/igpu-roofline)** measures achievable compute, bandwidth, and latency limits of mobile and integrated GPUs with Vulkan.
-- **[BetterTogether](https://github.com/ucsc-redwood/better-together)** pipelines an application across the CPU cores and integrated GPU of one SoC.
-  2.14x geomean speedup over the faster of CPU-only and GPU-only baselines on NVIDIA, Arm, and Qualcomm GPUs.
-  **Best Paper Award, IISWC 2025** · [paper](https://xuyanwen2012.github.io/publications/pdf-iiswc.pdf) · [slides](https://xuyanwen2012.github.io/publications/pdf-iiswc-slides.pdf)
-- **[Redwood](https://github.com/xuyanwen2012/redwood-rt)** splits tree-traversal workloads between CPUs and accelerators, with CPU, CUDA, and SYCL backends.
-  ISPASS 2023 · [paper](https://xuyanwen2012.github.io/publications/pdf-ispass.pdf) · [slides](https://xuyanwen2012.github.io/publications/pdf-ispass-slides.pdf)
-- **GPU Goldmines** specifies, runs, and tunes WebGPU kernels for LLM inference on edge devices.
-  arXiv 2026 · [paper](https://arxiv.org/pdf/2610.17321)
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/xuyanwen2012/vkrgss-rs"><img src="assets/legendary-warband.png" alt="Armies lined up under red banners in Legendary Warband, an RPG Maker XP game running in vkrgss"></a></td>
+    <td width="50%"><a href="https://xuyanwen2012.github.io/RMMV-Battle-System-JS/"><img src="assets/mv-battle.png" alt="Two armies fighting on a grass field in the RPG Maker MV battle system"></a></td>
+  </tr>
+  <tr>
+    <td>My 2015 game, running in <a href="https://github.com/xuyanwen2012/vkrgss-rs"><b>vkrgss</b></a></td>
+    <td>Its battle system, rebuilt in 2017: <a href="https://xuyanwen2012.github.io/RMMV-Battle-System-JS/"><b>play it in your browser</b></a></td>
+  </tr>
+</table>
 
-### Tools
+### Building now, with AI agents
 
-C++ · Vulkan · OpenCL · CUDA · SYCL · Python · Rust
+- **[vkrgss](https://github.com/xuyanwen2012/vkrgss-rs)**: plays classic RPG Maker games without the original runtime. Rust, with each frame drawn by one Vulkan compute dispatch.
+- **[igpu-roofline](https://github.com/xuyanwen2012/igpu-roofline)**: measures how fast a phone or laptop GPU can really go.
+- **[vk-kernel-wiki](https://github.com/xuyanwen2012/vk-kernel-wiki)**: a knowledge base that coding agents search when they optimize Vulkan shaders.
 
-### More
+### Before AI agents, 2015–2020
 
-[Website](https://xuyanwen2012.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dz62UqAAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yanwenxu/) · [Email](mailto:xuyanwen2012@gmail.com)
+- **[Legendary Warband](https://github.com/xuyanwen2012/XP-MBBS-7.0)**: an RPG Maker XP game of army battles, with sprites I drew myself. Ruby.
+- **[M&B Battle System](https://github.com/xuyanwen2012/RMMV-Battle-System-JS)**: the same idea for RPG Maker MV, as plugins you can use in your own game. JavaScript.
+- **[Groundbreakers](https://lqn8r.itch.io/groundbreakers-origin)**: a roguelike tower defense game in Unity. I was lead programmer on a student team.
+- **[elm-rust](https://github.com/xuyanwen2012/elm-rust)**: a parser and type checker for a small Elm-like language, in Rust.
+
+### Off GitHub
+
+By day I'm a GPU driver engineer. Away from the keyboard I fence and coach.
+
+[Website and papers](https://xuyanwen2012.github.io/) · [LinkedIn](https://www.linkedin.com/in/yanwenxu/) · [Email](mailto:xuyanwen2012@gmail.com)
